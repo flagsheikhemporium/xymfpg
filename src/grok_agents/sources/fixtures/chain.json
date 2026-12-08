@@ -1,0 +1,107 @@
+{
+  "8Wq3xTdCqvLm5nRr2ZuYb7Kf9GhJp4Ns6Vd1Ce7Ab2Xy": {
+    "token": {
+      "mint_authority": "revoked",
+      "freeze_authority": "revoked",
+      "lp_locked": true,
+      "lp_burned": true,
+      "transfer_tax": 0.0,
+      "creator_share": 0.03,
+      "liquidity_usd": 84000,
+      "holders": 1180
+    },
+    "holders_detail": {
+      "holders": 1180,
+      "top10_share": 0.21,
+      "creator_share": 0.03,
+      "sniper_share": 0.09,
+      "bundled_wallets": 0
+    }
+  },
+  "3Fp7yNkQr2Wd8Lm4Zc6Vb9Th1Rs5Gj7Kx2Dn4Pq6Ma8Z": {
+    "token": {
+      "mint_authority": "revoked",
+      "freeze_authority": "revoked",
+      "lp_locked": true,
+      "lp_burned": true,
+      "transfer_tax": 0.0,
+      "creator_share": 0.06,
+      "liquidity_usd": 41000,
+      "holders": 640
+    },
+    "holders_detail": {
+      "holders": 640,
+      "top10_share": 0.28,
+      "creator_share": 0.06,
+      "sniper_share": 0.14,
+      "bundled_wallets": 0
+    }
+  },
+  "6Ht2Kd9Wq4Nb7Rf1Zx5Cm8Vp3Ls6Yj2Gt4Dq9Ra7Nw3B": {
+    "token": {
+      "mint_authority": "revoked",
+      "freeze_authority": "revoked",
+      "lp_locked": true,
+      "lp_burned": true,
+      "transfer_tax": 0.0,
+      "creator_share": 0.08,
+      "liquidity_usd": 33000,
+      "holders": 310
+    },
+    "holders_detail": {
+      "holders": 310,
+      "top10_share": 0.72,
+      "creator_share": 0.08,
+      "sniper_share": 0.41,
+      "bundled_wallets": 6
+    }
+  },
+  "5Yb8Nq2Wd7Kf3Zr6Cm9Vt1Ls4Gj8Hx2Dp5Rn7Aq3Mz6T": {
+    "token": {
+      "mint_authority": "9xQeWvG816bUx9EPjHmaT23yvVM2ZWbrrpZb9PusVFin",
+      "freeze_authority": "revoked",
+      "lp_locked": true,
+      "lp_burned": true,
+      "transfer_tax": 0.0,
+      "creator_share": 0.05,
+      "liquidity_usd": 22000,
+      "holders": 220
+    }
+  },
+  "9Kx4Rm7Bd2Nf6Zt3Cq8Vw1Ls5Gh7Yj2Dp4Rn9Aq6Mz3W": {
+    "token": {
+      "mint_authority": "revoked",
+      "freeze_authority": "revoked",
+      "lp_locked": false,
+      "lp_burned": false,
+      "transfer_tax": 0.0,
+      "creator_share": 0.07,
+      "liquidity_usd": 19000,
+      "holders": 190
+    }
+  },
+  "2Dq6Ln9Wt4Kf7Zb3Cm1Vp8Rs5Gj2Hx6Yn4Ad7Rq9Mz1K": {
+    "token": {
+      "mint_authority": "revoked",
+      "freeze_authority": "revoked",
+      "lp_locked": true,
+      "lp_burned": true,
+      "transfer_tax": 0.0,
+      "creator_share": 0.61,
+      "liquidity_usd": 26000,
+      "holders": 150
+    }
+  },
+  "7Nw3Kq8Rd5Lf2Zc9Vm6Bt1Ps4Gj7Hx3Yn8Aq2Rd6Mz5L": {
+    "token": {
+      "mint_authority": "revoked",
+      "freeze_authority": "revoked",
+      "lp_locked": true,
+      "lp_burned": true,
+      "transfer_tax": 0.05,
+      "creator_share": 0.04,
+      "liquidity_usd": 12000,
+      "holders": 130
+    }
+  }
+}

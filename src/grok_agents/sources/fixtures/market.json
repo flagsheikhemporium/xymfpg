@@ -1,0 +1,117 @@
+{
+  "pairs": [
+    {
+      "address": "8Wq3xTdCqvLm5nRr2ZuYb7Kf9GhJp4Ns6Vd1Ce7Ab2Xy",
+      "symbol": "AAA",
+      "liquidity_usd": 84000,
+      "age_minutes": 95,
+      "holders": 1180,
+      "volume_24h_usd": 260000,
+      "source": "fixture:aggregator"
+    },
+    {
+      "address": "3Fp7yNkQr2Wd8Lm4Zc6Vb9Th1Rs5Gj7Kx2Dn4Pq6Ma8Z",
+      "symbol": "BBB",
+      "liquidity_usd": 41000,
+      "age_minutes": 210,
+      "holders": 640,
+      "volume_24h_usd": 88000,
+      "source": "fixture:aggregator"
+    },
+    {
+      "address": "6Ht2Kd9Wq4Nb7Rf1Zx5Cm8Vp3Ls6Yj2Gt4Dq9Ra7Nw3B",
+      "symbol": "CCC",
+      "liquidity_usd": 33000,
+      "age_minutes": 40,
+      "holders": 310,
+      "volume_24h_usd": 51000,
+      "source": "fixture:aggregator"
+    },
+    {
+      "address": "5Yb8Nq2Wd7Kf3Zr6Cm9Vt1Ls4Gj8Hx2Dp5Rn7Aq3Mz6T",
+      "symbol": "MNT",
+      "liquidity_usd": 22000,
+      "age_minutes": 25,
+      "holders": 220,
+      "volume_24h_usd": 47000,
+      "source": "fixture:aggregator"
+    },
+    {
+      "address": "9Kx4Rm7Bd2Nf6Zt3Cq8Vw1Ls5Gh7Yj2Dp4Rn9Aq6Mz3W",
+      "symbol": "LPX",
+      "liquidity_usd": 19000,
+      "age_minutes": 60,
+      "holders": 190,
+      "volume_24h_usd": 30000,
+      "source": "fixture:aggregator"
+    },
+    {
+      "address": "2Dq6Ln9Wt4Kf7Zb3Cm1Vp8Rs5Gj2Hx6Yn4Ad7Rq9Mz1K",
+      "symbol": "CRT",
+      "liquidity_usd": 26000,
+      "age_minutes": 15,
+      "holders": 150,
+      "volume_24h_usd": 61000,
+      "source": "fixture:aggregator"
+    },
+    {
+      "address": "7Nw3Kq8Rd5Lf2Zc9Vm6Bt1Ps4Gj7Hx3Yn8Aq2Rd6Mz5L",
+      "symbol": "TAX",
+      "liquidity_usd": 12000,
+      "age_minutes": 300,
+      "holders": 130,
+      "volume_24h_usd": 15000,
+      "source": "fixture:aggregator"
+    },
+    {
+      "address": "4Rt9Mq2Kd6Nf8Zb5Cv3Lp7Ws1Gj4Hx9Yn6Aq8Rd2Mz7C",
+      "symbol": "THN",
+      "liquidity_usd": 340,
+      "age_minutes": 12,
+      "holders": 95,
+      "volume_24h_usd": 900,
+      "source": "fixture:aggregator"
+    },
+    {
+      "address": "1Zc5Nq8Rd3Kf6Vb9Cm2Lt7Ps4Gj1Hx5Yn3Aq6Rd8Mz2V",
+      "symbol": "OLD",
+      "liquidity_usd": 60000,
+      "age_minutes": 5200,
+      "holders": 2400,
+      "volume_24h_usd": 12000,
+      "source": "fixture:aggregator"
+    },
+    {
+      "address": "8Vb2Rq6Kd9Nf4Zc7Cm5Lt1Ps3Gj8Hx4Yn9Aq5Rd7Mz1N",
+      "symbol": "LNL",
+      "liquidity_usd": 15000,
+      "age_minutes": 8,
+      "holders": 11,
+      "volume_24h_usd": 4000,
+      "source": "fixture:aggregator"
+    }
+  ],
+  "social": {
+    "8Wq3xTdCqvLm5nRr2ZuYb7Kf9GhJp4Ns6Vd1Ce7Ab2Xy": {
+      "mentions_1h": 240,
+      "unique_authors": 155,
+      "bot_ratio": 0.18,
+      "median_account_age_days": 410,
+      "prior_mentions_1h": 60
+    },
+    "3Fp7yNkQr2Wd8Lm4Zc6Vb9Th1Rs5Gj7Kx2Dn4Pq6Ma8Z": {
+      "mentions_1h": 900,
+      "unique_authors": 21,
+      "bot_ratio": 0.86,
+      "median_account_age_days": 4,
+      "prior_mentions_1h": 15
+    },
+    "6Ht2Kd9Wq4Nb7Rf1Zx5Cm8Vp3Ls6Yj2Gt4Dq9Ra7Nw3B": {
+      "mentions_1h": 120,
+      "unique_authors": 74,
+      "bot_ratio": 0.22,
+      "median_account_age_days": 180,
+      "prior_mentions_1h": 40
+    }
+  }
+}
